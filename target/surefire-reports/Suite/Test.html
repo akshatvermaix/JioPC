@@ -1,0 +1,1182 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/16</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Feb 10 16:39:27 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (136 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Jio.JioHomePC.setup.BaseClass.configure()'><b>configure</b><br>Test class: Jio.JioHomePC.setup.BaseClass</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace232307208", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace232307208'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>28</td>
+<td>Jio.JioHomePC.setup.BaseClass@64cd705f</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.configureApp()'><b>configureApp</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.afterMethod()'><b>afterMethod</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.setup()'><b>setup</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2011342562", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2011342562'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.version()'><b>version</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace544628437", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace544628437'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.verifytile()'><b>verifytile</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1627781283", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1627781283'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.code()'><b>code</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace185203393", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace185203393'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.alertpaired()'><b>alertpaired</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace291651850", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace291651850'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.pairing()'><b>pairing</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.pairing() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1659435106", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1659435106'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.pairing() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.keyboard()'><b>keyboard</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1658785779", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1658785779'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.cross_button()'><b>cross_button</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1365197105", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1365197105'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.pairing_request()'><b>pairing_request</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace46259342", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace46259342'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.taponPair()'><b>taponPair</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.pairing_request() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace22040992", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace22040992'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.pairing_request() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.setting()'><b>setting</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace429804587", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace429804587'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.selectStb()'><b>selectStb</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1691858720", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1691858720'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.invalid()'><b>invalid</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1627496281", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1627496281'><pre>java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@636be97c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@636be97c]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.move_cursor()'><b>move_cursor</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1280443567", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1280443567'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.pair()'><b>pair</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1538511917", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1538511917'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+<tr>
+<td title='Jio.JioHomePC.Testcases.dTest.intro()'><b>intro</b><br>Test class: Jio.JioHomePC.Testcases.dTest</td>
+<td><div><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace653515020", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace653515020'><pre>java.lang.RuntimeException: Failed to initialize STB driver
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:81)
+	at Jio.JioHomePC.setup.BaseClass.configure(BaseClass.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: &apos;LM0003531&apos;, ip: &apos;2409:40c0:3006:ca66:340e:a90f:97fe:549d%en0&apos;
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:uiautomator2ServerInstallTimeout=120000, appium:autoGrantPermissions=true, platformName=ANDROID, appium:newCommandTimeout=120, appium:adbExecTimeout=120000, appium:automationName=uiautomator2, appium:skipServerInstallation=true, appium:ignoreHiddenApiPolicyError=true, appium:udid=192.168.31.219:5555, appium:platformVersion=10, appium:uiautomator2ServerLaunchTimeout=120000}], desiredCapabilities=Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}}]
+Capabilities {appium:adbExecTimeout: 120000, appium:autoGrantPermissions: true, appium:automationName: uiautomator2, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:platformVersion: 10, appium:skipServerInstallation: true, appium:udid: 192.168.31.219:5555, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:116)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:96)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at Jio.JioHomePC.setup.XCUITestOptionsClass.configureSTB(XCUITestOptionsClass.java:68)
+	... 22 more
+</pre></div></td>
+<td>0</td>
+<td>Jio.JioHomePC.Testcases.dTest@636be97c</td></tr>
+</table><p>
+</body>
+</html>

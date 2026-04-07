@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="0" failed="0" skipped="16">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T15:49:50 IST" name="Suite" finished-at="2026-02-10T15:49:50 IST" duration-ms="169">
+    <groups>
+    </groups>
+    <test started-at="2026-02-10T15:49:50 IST" name="Test" finished-at="2026-02-10T15:49:50 IST" duration-ms="169">
+      <class name="Jio.JioHomePC.Testcases.dTest">
+        <test-method is-config="true" signature="configureApp()[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="configureApp" finished-at="2026-02-10T15:49:50 IST" duration-ms="113" status="FAIL">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureApp -->
+        <test-method signature="version()[pri:1, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="version" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- version -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="verifytile()[pri:2, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="verifytile" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifytile -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="setup()[pri:3, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="setup" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="setting()[pri:4, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="setting" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setting -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="selectStb()[pri:5, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="selectStb" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectStb -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="pair()[pri:6, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="pair" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pair -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="pairing_request()[pri:7, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="pairing_request" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pairing_request -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="taponPair()[pri:8, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="taponPair" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.pairing_request" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.pairing_request() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.pairing_request() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- taponPair -->
+        <test-method signature="alertpaired()[pri:9, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="alertpaired" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.taponPair" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- alertpaired -->
+        <test-method signature="code()[pri:10, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="code" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.alertpaired" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- code -->
+        <test-method signature="keyboard()[pri:11, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="keyboard" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.code" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- keyboard -->
+        <test-method signature="invalid()[pri:12, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="invalid" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.keyboard" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalid -->
+        <test-method signature="pairing()[pri:13, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="pairing" finished-at="2026-02-10T15:49:50 IST" depends-on-methods="Jio.JioHomePC.Testcases.dTest.invalid" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method Jio.JioHomePC.Testcases.dTest.pairing() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.pairing() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pairing -->
+        <test-method signature="intro()[pri:14, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="intro" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intro -->
+        <test-method signature="cross_button()[pri:15, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="cross_button" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cross_button -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="move_cursor()[pri:16, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="move_cursor" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 "The request to open "com.jio.home" failed." UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open "com.jio.home" failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"" UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for "com.jio.home"}}}
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- move_cursor -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:Jio.JioHomePC.Testcases.dTest@776aec5c]" started-at="2026-02-10T15:49:50 IST" name="afterMethod" finished-at="2026-02-10T15:49:50 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- Jio.JioHomePC.Testcases.dTest -->
+      <class name="Jio.JioHomePC.setup.BaseClass">
+        <test-method is-config="true" signature="configure()[pri:0, instance:Jio.JioHomePC.setup.BaseClass@5fe94a96]" started-at="2026-02-10T15:49:30 IST" name="configure" finished-at="2026-02-10T15:49:50 IST" duration-ms="20433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Jio.JioHomePC.setup.BaseClass@5fe94a96]" started-at="2026-02-10T15:49:51 IST" name="tearDown" finished-at="2026-02-10T15:49:51 IST" duration-ms="715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Jio.JioHomePC.setup.BaseClass -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

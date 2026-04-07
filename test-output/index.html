@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-skipped">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">16 methods,  16 skipped,  </span>
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods skipped suite-Suite"> (hide)</a> <!-- hide-methods skipped suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods skipped suite-Suite"> (show)</a> <!-- show-methods skipped suite-Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="alertpaired">alertpaired</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="code">code</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="cross_button">cross_button</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="intro">intro</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="invalid">invalid</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="keyboard">keyboard</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="move_cursor">move_cursor</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="pair">pair</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="pairing">pairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="pairing_request">pairing_request</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="selectStb">selectStb</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="setting">setting</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="setup">setup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="taponPair">taponPair</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="verifytile">verifytile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jio.JioHomePC.Testcases.dTest" class="method navigator-link" hash-for-method="version">version</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">Jio.JioHomePC.Testcases.dTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="alertpaired">
+                  </a> <!-- alertpaired -->
+                  <span class="method-name">alertpaired</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="code">
+                  </a> <!-- code -->
+                  <span class="method-name">code</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.alertpaired() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="cross_button">
+                  </a> <!-- cross_button -->
+                  <span class="method-name">cross_button</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="intro">
+                  </a> <!-- intro -->
+                  <span class="method-name">intro</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalid">
+                  </a> <!-- invalid -->
+                  <span class="method-name">invalid</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="keyboard">
+                  </a> <!-- keyboard -->
+                  <span class="method-name">keyboard</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.keyboard() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.code() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="move_cursor">
+                  </a> <!-- move_cursor -->
+                  <span class="method-name">move_cursor</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="pair">
+                  </a> <!-- pair -->
+                  <span class="method-name">pair</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="pairing">
+                  </a> <!-- pairing -->
+                  <span class="method-name">pairing</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.pairing() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.invalid() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="pairing_request">
+                  </a> <!-- pairing_request -->
+                  <span class="method-name">pairing_request</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectStb">
+                  </a> <!-- selectStb -->
+                  <span class="method-name">selectStb</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="setting">
+                  </a> <!-- setting -->
+                  <span class="method-name">setting</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="setup">
+                  </a> <!-- setup -->
+                  <span class="method-name">setup</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="taponPair">
+                  </a> <!-- taponPair -->
+                  <span class="method-name">taponPair</span>
+                  <div class="stack-trace">java.lang.Throwable: Method Jio.JioHomePC.Testcases.dTest.taponPair() on instance Jio.JioHomePC.Testcases.dTest@776aec5c depends on not successfully finished methods 
+[Jio.JioHomePC.Testcases.dTest.pairing_request() on instance Jio.JioHomePC.Testcases.dTest@776aec5c]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifytile">
+                  </a> <!-- verifytile -->
+                  <span class="method-name">verifytile</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="version">
+                  </a> <!-- version -->
+                  <span class="method-name">version</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: Error Domain=FBSOpenApplicationServiceErrorDomain Code=4 &quot;The request to open &quot;com.jio.home&quot; failed.&quot; UserInfo={BSErrorCodeDescription=InvalidRequest, NSLocalizedDescription=The request to open &quot;com.jio.home&quot; failed., FBSOpenApplicationRequestID=0xd76c, NSUnderlyingError=0x600000cb3840 {Error Domain=FBSOpenApplicationErrorDomain Code=4 &quot;Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;&quot; UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application info provider (FBSApplicationLibrary) returned nil for &quot;com.jio.home&quot;}}}
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.2&apos;, java.version: &apos;21.0.7&apos;
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [4a445bfa-631c-4811-a7bb-58a285d5286c, activateApp {bundleId=com.jio.home}]
+Capabilities {appium:animationCoolOffTimeout: 0, appium:automationName: XCUITest, appium:databaseEnabled: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:newCommandTimeout: 300, appium:noReset: true, appium:platformVersion: 26.2, appium:shouldWaitForQuiescence: false, appium:takesScreenshot: true, appium:udid: 1E1BD521-58B5-41D7-8DDF-448..., appium:useNewWDA: false, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 4a445bfa-631c-4811-a7bb-58a285d5286c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:302)
+	at io.appium.java_client.CommandExecutionHelper.execute(CommandExecutionHelper.java:36)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:202)
+	at io.appium.java_client.InteractsWithApps.activateApp(InteractsWithApps.java:178)
+	at Jio.JioHomePC.Utils.iOSFeatures.launchAppWithoutLogs(iOSFeatures.java:41)
+	at Jio.JioHomePC.Testcases.dTest.configureApp(dTest.java:37)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-skipped -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/akshat.verma/eclipse-workspace/JioHomePC/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;Jio.JioHomePC.ExtentReport.ExtentListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Jio.JioHomePC.setup.BaseClass&quot;/&gt;
+      &lt;class name=&quot;Jio.JioHomePC.Testcases.dTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (2 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(16);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'pairing')
+data.setCell(0, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(0, 3, 0);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'alertpaired')
+data.setCell(1, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(1, 3, 0);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'cross_button')
+data.setCell(2, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(2, 3, 0);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'code')
+data.setCell(3, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(3, 3, 0);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'keyboard')
+data.setCell(4, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(4, 3, 0);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifytile')
+data.setCell(5, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(5, 3, 0);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'invalid')
+data.setCell(6, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(6, 3, 0);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'setting')
+data.setCell(7, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(7, 3, 0);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'pair')
+data.setCell(8, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(8, 3, 0);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'setup')
+data.setCell(9, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(9, 3, 0);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'selectStb')
+data.setCell(10, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(10, 3, 0);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'pairing_request')
+data.setCell(11, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(11, 3, 0);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'version')
+data.setCell(12, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(12, 3, 0);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'move_cursor')
+data.setCell(13, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(13, 3, 0);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'intro')
+data.setCell(14, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(14, 3, 0);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'taponPair')
+data.setCell(15, 2, 'Jio.JioHomePC.Testcases.dTest')
+data.setCell(15, 3, 0);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 0 ms</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">2 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jio.JioHomePC.Testcases.dTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">configure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jio.JioHomePC.setup.BaseClass</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">configure</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jio.JioHomePC.Testcases.dTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">configureApp</span>
+                <span class="method-start">20444 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jio.JioHomePC.setup.BaseClass</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">20869 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
